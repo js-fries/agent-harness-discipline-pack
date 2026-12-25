@@ -33,7 +33,7 @@ A note on trusting this pack: by the standard of its own first skill, the origin
 | 2 | [`state-first-preflight`](drafts/state-first-preflight/SKILL.md) | Read the state before you act — and let the state veto the action. Offline-pause gate included. | 即用 |
 | 3 | [`failure-trace-learning`](drafts/failure-trace-learning/SKILL.md) | Failures become gates/rules/tests in the same session; audits report only new debt. | 即用 |
 | 4 | [`memory-governance`](drafts/memory-governance/SKILL.md) | A constitution for shared agent memory: zero-dependency, no embeddings, freshness-checked citations. | 即用（升格門檻為部署參數） |
-| 5 | [`zellij-agent-team`](drafts/zellij-agent-team/SKILL.md) | A persistent Claude Code agent team on native Windows: Zellij panes, captain patrols, reconstruction-based recovery. 對應的 CLI repo 將於完成獨立環境驗證後釋出。 | 案例研究 |
+| 5 | [`zellij-agent-team`](drafts/zellij-agent-team/SKILL.md) | A persistent Claude Code agent team on native Windows: Zellij panes, captain patrols, reconstruction-based recovery. 對應的 CLI repo 已釋出：[zat-agent-team](https://github.com/js-fries/zat-agent-team)。 | 案例研究 |
 | 6 | [`subagent-dispatch-governance`](drafts/subagent-dispatch-governance/SKILL.md) | The full dispatch loop: briefs, NEEDS_CONTEXT, tiered models, audited hand-backs, telemetry. | 即用 |
 | 7 | [`skill-routing-engine`](drafts/skill-routing-engine/SKILL.md) | Route by trigger table and budget caps; prove routing quality with frozen evals. | 規格版 |
 | 8 | [`mcp-on-demand`](drafts/mcp-on-demand/SKILL.md) | Tool surface as budgeted inventory: names first, one schema at a time, disabled means absent. | 規格版 |

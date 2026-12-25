@@ -1,5 +1,7 @@
 # Launch copy — agent-harness-discipline-pack
 
+> **歷史草案（Historical draft）**：本文件為發布前的 launch 規劃草案，保留供參考；其內容（包括下方 Topics 清單）已不反映 repo 目前的實際狀態。
+> *This file is a pre-launch planning draft kept for reference; its contents, including the Topics list below, no longer reflect the live repo.*
 
 ## GitHub repo description (About)
 
